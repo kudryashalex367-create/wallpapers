@@ -82,16 +82,3 @@ awww img ~/wallpapers/wallhaven-v9vyzp.jpg --transition-type wipe
 
 Если ты автор одной из работ и хочешь, чтобы её убрали, открой issue, и я сразу удалю.
 
----
-
-## (⌐■_■) Связанные репозитории
-
-* [dotfiles](https://github.com/kudryashalex367-create/dotfiles): Monochrome Obsidian для Arch + niri
-* [Termux-dotfiles](https://github.com/kudryashalex367-create/Termux-dotfiles): тот же вайб, но на телефоне
-
----
-
-```
-$ sudo touch grass
-alex is not in the sudoers file. This incident will be reported.
-```
