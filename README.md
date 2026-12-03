@@ -7,11 +7,11 @@
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-GPL_v3-c4b5fd?style=flat-square&labelColor=15111f" alt="GNU GPL v3">
   </a>
-</p>««Dark rice needs bright walls.» — обои, которые реально стоят у меня на рабочем столе.»
+</p>«"Dark rice needs bright walls." — обои, которые реально стоят у меня на рабочем столе.»
 
 <p align="center">
-  <img src="./wallhaven-v9vyzp.jpg" alt="Featured wallpaper" width="100%">
-</p>Небольшая, но отобранная вручную коллекция обоев для моей рабочей станции на Arch Linux + Mango (mangowm). Никаких тысяч папок с мусором: только то, что я сам выбрал и не удалил через неделю. Всё отсюда лежит у меня на рабочем столе. Первоисточник большинства работ — "Wallhaven" (https://wallhaven.cc). (⌐■_■)
+  <img src="wallhaven-v9vyzp.jpg" alt="featured wallpaper" width="100%">
+</p>Небольшая, но отобранная вручную коллекция обоев для моей рабочей станции на Arch Linux + Mango (mangowm). Никаких тысяч папок с мусором: только то, что я сам выбрал и не удалил через неделю. Всё отсюда лежит у меня на рабочем столе, первоисточник большинства работ: "wallhaven.cc" (https://wallhaven.cc) (⌐■_■)
 
 Репозиторий дополняет "dotfiles" (https://github.com/kudryashalex367-create/dotfiles): скрипты оттуда берут картинки напрямую из "~/wallpapers".
 
@@ -31,8 +31,8 @@
 
 ٩(◕‿◕)۶ Что внутри
 
-- (✿◠‿◠) Вайб: тёплые закаты, сакура, пустые станции, аниме-девочки на верандах, серебристый Porsche 930 и гора Фудзи.
-- (☞ﾟヮﾟ)☞ Форматы: ".png" и ".jpg".
+* (✿◠‿◠) Вайб: тёплые закаты, сакура, пустые станции, аниме-девочки на верандах, серебристый Porsche 930 и гора Фудзи
+* (☞ﾟヮﾟ)☞ Форматы: ".png" и ".jpg"
 
 Идея контраста простая: интерфейс оформлен в стиле Obsidian Violet, поэтому цветные арты работают как единственный источник сочного живого света на экране, мягко подсвечивая матовое стекло терминала и панелей.
 
@@ -42,11 +42,11 @@
 
 (ง •̀_•́)ง Как это работает с моим сетапом
 
-Обои меняются через "awww" с 144 Hz wipe-шторкой. Два хоткея в Mango:
+Обои меняются через awww с 144 Hz wipe-шторкой. Два хоткея в Mango:
 
 Комбинация| Действие
-"Super + A"| Случайные обои в один клик со 144 Hz шторкой ("wall-random").
-"Super + W"| Интерактивное меню выбора обоев из "~/wallpapers" (Fuzzel + "awww").
+"Super + A"| Случайные обои в один клик со 144Hz шторкой ("wall-random")
+"Super + W"| Интерактивное меню выбора обоев из "~/wallpapers" (Fuzzel + "awww")
 
 «(ノಠ益ಠ)ノ Папка должна лежать именно в "~/wallpapers", иначе скрипты из "dotfiles" (https://github.com/kudryashalex367-create/dotfiles) её не найдут.»
 
@@ -75,107 +75,16 @@ awww img ~/wallpapers/wallhaven-v9vyzp.jpg --transition-type wipe
 
 (づ｡◕‿‿◕｡)づ Галерея
 
-Все обои из репозитория — в одном месте.
-
 <details>
-<summary>Показать галерею обоев (18 изображений)</summary><table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="./0anime9.jpg"><img src="./0anime9.jpg" alt="0anime9" width="280"></a><br>
-      <code>0anime9.jpg</code>
-    </td>
-    <td align="center" width="33%">
-      <a href="./37.jpg"><img src="./37.jpg" alt="37" width="280"></a><br>
-      <code>37.jpg</code>
-    </td>
-    <td align="center" width="33%">
-      <a href="./59919008_p0.png"><img src="./59919008_p0.png" alt="59919008" width="280"></a><br>
-      <code>59919008_p0.png</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="./aafcf6cf516a7ed7d12265dabd58bfb1.jpg"><img src="./aafcf6cf516a7ed7d12265dabd58bfb1.jpg" alt="aafcf6" width="280"></a><br>
-      <code>aafcf6cf516a7ed7d12265dabd58bfb1.jpg</code>
-    </td>
-    <td align="center">
-      <a href="./anime_skull.png"><img src="./anime_skull.png" alt="Anime skull" width="280"></a><br>
-      <code>anime_skull.png</code>
-    </td>
-    <td align="center">
-      <a href="./lain.png"><img src="./lain.png" alt="Serial Experiments Lain" width="280"></a><br>
-      <code>lain.png</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="./wallhaven-281d5y.png"><img src="./wallhaven-281d5y.png" alt="Wallhaven 281d5y" width="280"></a><br>
-      <code>wallhaven-281d5y.png</code><br>
-      <a href="https://wallhaven.cc/w/281d5y">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-gwpl9e.png"><img src="./wallhaven-gwpl9e.png" alt="Wallhaven gwpl9e" width="280"></a><br>
-      <code>wallhaven-gwpl9e.png</code><br>
-      <a href="https://wallhaven.cc/w/gwpl9e">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-k82d91.png"><img src="./wallhaven-k82d91.png" alt="Wallhaven k82d91" width="280"></a><br>
-      <code>wallhaven-k82d91.png</code><br>
-      <a href="https://wallhaven.cc/w/k82d91">Wallhaven</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="./wallhaven-k881zd.jpg"><img src="./wallhaven-k881zd.jpg" alt="Wallhaven k881zd" width="280"></a><br>
-      <code>wallhaven-k881zd.jpg</code><br>
-      <a href="https://wallhaven.cc/w/k881zd">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-k8loqq.jpg"><img src="./wallhaven-k8loqq.jpg" alt="Wallhaven k8loqq" width="280"></a><br>
-      <code>wallhaven-k8loqq.jpg</code><br>
-      <a href="https://wallhaven.cc/w/k8loqq">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-l315vy.png"><img src="./wallhaven-l315vy.png" alt="Wallhaven l315vy" width="280"></a><br>
-      <code>wallhaven-l315vy.png</code><br>
-      <a href="https://wallhaven.cc/w/l315vy">Wallhaven</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="./wallhaven-lywpjl.jpg"><img src="./wallhaven-lywpjl.jpg" alt="Wallhaven lywpjl" width="280"></a><br>
-      <code>wallhaven-lywpjl.jpg</code><br>
-      <a href="https://wallhaven.cc/w/lywpjl">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-pomle9.jpg"><img src="./wallhaven-pomle9.jpg" alt="Wallhaven pomle9" width="280"></a><br>
-      <code>wallhaven-pomle9.jpg</code><br>
-      <a href="https://wallhaven.cc/w/pomle9">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-qrz9wl.jpg"><img src="./wallhaven-qrz9wl.jpg" alt="Wallhaven qrz9wl" width="280"></a><br>
-      <code>wallhaven-qrz9wl.jpg</code><br>
-      <a href="https://wallhaven.cc/w/qrz9wl">Wallhaven</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="./wallhaven-v9vyzp.jpg"><img src="./wallhaven-v9vyzp.jpg" alt="Wallhaven v9vyzp" width="280"></a><br>
-      <code>wallhaven-v9vyzp.jpg</code><br>
-      <a href="https://wallhaven.cc/w/v9vyzp">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-ymgo5l.png"><img src="./wallhaven-ymgo5l.png" alt="Wallhaven ymgo5l" width="280"></a><br>
-      <code>wallhaven-ymgo5l.png</code><br>
-      <a href="https://wallhaven.cc/w/ymgo5l">Wallhaven</a>
-    </td>
-    <td align="center">
-      <a href="./wallhaven-yqg6r7.jpg"><img src="./wallhaven-yqg6r7.jpg" alt="Wallhaven yqg6r7" width="280"></a><br>
-      <code>wallhaven-yqg6r7.jpg</code><br>
-      <a href="https://wallhaven.cc/w/yqg6r7">Wallhaven</a>
-    </td>
-  </tr>
-</table></details>---
+<summary><b>Показать все обои</b> (18 изображений, галерея свёрнута по умолчанию)</summary><br>| | 
+<img src="0anime9.jpg" width="300" alt="0anime9"><br>"0anime9.jpg"| <img src="37.jpg" width="300" alt="37"><br>"37.jpg"| <img src="59919008_p0.png" width="300" alt="59919008"><br>"59919008_p0.png"
+<img src="aafcf6cf516a7ed7d12265dabd58bfb1.jpg" width="300" alt="aafcf6"><br>"aafcf6cf516a7ed7d12265dabd58bfb1.jpg"| <img src="anime_skull.png" width="300" alt="Anime skull"><br>"anime_skull.png"| <img src="lain.png" width="300" alt="Serial Experiments Lain"><br>"lain.png"
+<img src="wallhaven-281d5y.png" width="300" alt="Wallhaven 281d5y"><br>""281d5y"" (https://wallhaven.cc/w/281d5y)| <img src="wallhaven-gwpl9e.png" width="300" alt="Wallhaven gwpl9e"><br>""gwpl9e"" (https://wallhaven.cc/w/gwpl9e)| <img src="wallhaven-k82d91.png" width="300" alt="Wallhaven k82d91"><br>""k82d91"" (https://wallhaven.cc/w/k82d91)
+<img src="wallhaven-k881zd.jpg" width="300" alt="Wallhaven k881zd"><br>""k881zd"" (https://wallhaven.cc/w/k881zd)| <img src="wallhaven-k8loqq.jpg" width="300" alt="Wallhaven k8loqq"><br>""k8loqq"" (https://wallhaven.cc/w/k8loqq)| <img src="wallhaven-l315vy.png" width="300" alt="Wallhaven l315vy"><br>""l315vy"" (https://wallhaven.cc/w/l315vy)
+<img src="wallhaven-lywpjl.jpg" width="300" alt="Wallhaven lywpjl"><br>""lywpjl"" (https://wallhaven.cc/w/lywpjl)| <img src="wallhaven-pomle9.jpg" width="300" alt="Wallhaven pomle9"><br>""pomle9"" (https://wallhaven.cc/w/pomle9)| <img src="wallhaven-qrz9wl.jpg" width="300" alt="Wallhaven qrz9wl"><br>""qrz9wl"" (https://wallhaven.cc/w/qrz9wl)
+<img src="wallhaven-v9vyzp.jpg" width="300" alt="Wallhaven v9vyzp"><br>""v9vyzp"" (https://wallhaven.cc/w/v9vyzp)| <img src="wallhaven-ymgo5l.png" width="300" alt="Wallhaven ymgo5l"><br>""ymgo5l"" (https://wallhaven.cc/w/ymgo5l)| <img src="wallhaven-yqg6r7.jpg" width="300" alt="Wallhaven yqg6r7"><br>""yqg6r7"" (https://wallhaven.cc/w/yqg6r7)
+
+</details>---
 
 <a id="rights"></a>
 
